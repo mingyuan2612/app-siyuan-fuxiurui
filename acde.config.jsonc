@@ -1,0 +1,18 @@
+{
+  "$schema": "./acde.config.schema.json",
+  "//": "SiYuan (思源笔记) for Dopame OS — Go 内核随包 + 薄 JS 后端反代",
+  "type": "app",
+  "id": "siyuan",
+  "label": "SiYuan 思源笔记",
+  "icon": "accessories-text-editor",
+  "//entry": "内核自己托管网页，entry 设为 / 让窗口从后端加载页面",
+  "entry": "/",
+  "backend": {
+    "entry": "src/server.ts",
+    "//files": "随包带：Go 内核二进制、前端 stage、主题 appearance、pandoc 导出资源",
+    "files": ["bin", "stage", "appearance", "conf", "pandoc"]
+  },
+  "capabilities": {},
+  "//heapMb": "Go 内核 + SQLite + 全文搜索，默认 256 太小，给 2.5GiB",
+  "heapMb": 640
+}

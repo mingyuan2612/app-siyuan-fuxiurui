@@ -1,0 +1,21 @@
+{
+  "name": "app-siyuan-fuxiurui",
+  "version": "3.9.0",
+  "private": true,
+  "type": "module",
+  "description": "SiYuan 思源笔记 v3.9.0 for Dopame OS — Go 内核随包 + 薄 JS 后端反代",
+  "scripts": {
+    "fetch": "bash scripts/fetch-assets.sh",
+    "check": "bash scripts/acdev.sh check",
+    "build": "bash scripts/acdev.sh build",
+    "dev": "bash scripts/acdev.sh dev",
+    "e2e": "bash scripts/e2e.sh",
+    "e2e:headed": "bash scripts/e2e.sh --headed --workers 1",
+    "verify": "npm run build && npm run e2e"
+  },
+  "devDependencies": {
+    "@acde/api": "file:./.acde-sdk",
+    "vite": "^8"
+  },
+  "packageManager": "npm@10.9.9"
+}

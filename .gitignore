@@ -1,0 +1,20 @@
+# 生成物 / 大文件：由 scripts/fetch-assets.sh 按需拉取，不进仓库
+# 用 * 而非目录名，才能保留 .gitkeep 占位
+.acde/
+.cache/
+node_modules/
+bin/*
+!bin/.gitkeep
+stage/*
+!stage/.gitkeep
+appearance/*
+!appearance/.gitkeep
+conf/*
+!conf/.gitkeep
+
+# pandoc 主程序体积大（linux 34M / darwin 40M），不进 git；只保留 pandoc-resources（模板/lua）
+pandoc/*.zip
+
+# 运行时数据
+*.log
+.DS_Store
