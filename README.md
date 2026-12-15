@@ -1,0 +1,3 @@
+# SiYuan for Dopame OS
+
+Initializing repository...
